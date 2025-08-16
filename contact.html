@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact Us — Lumina Academy</title>
+  <meta name="description" content="Contact Lumina Academy. Find our phone, email, address, office hours, and send us a message via the contact form.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="contact.html">
+  <meta property="og:title" content="Contact Us — Lumina Academy">
+  <meta property="og:description" content="Get in touch with Lumina Academy for admissions, programs, or general inquiries.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="contact.html">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=1200&q=80&auto=format&fit=crop">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to content</a>
+  <header class="site-header" data-open="false">
+    <div class="container navbar" role="navigation" aria-label="Primary">
+      <a href="index.html" class="brand" aria-label="Lumina Academy Home">
+        <img src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=200&h=200&auto=format&fit=crop" alt="Lumina Academy logo">
+        <span>Lumina Academy</span>
+      </a>
+      <nav id="menu" class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="faculty.html">Faculty &amp; Leadership</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-controls="menu">
+        <span>Menu</span>
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="section">
+      <div class="container contact-card">
+        <h1>Contact Us</h1>
+        <p>We’re here to help. Reach out for admissions, program details, partnerships, or general questions.</p>
+
+        <div class="contact-row" style="margin-top: 16px;">
+          <div class="card">
+            <div class="card-body">
+              <h2>Get in touch</h2>
+              <div class="grid grid-2" style="margin-top: 10px;">
+                <div>
+                  <h3>Contact Details</h3>
+                  <p><strong>Phone:</strong> <a href="tel:+15551234567">+1 (555) 123-4567</a></p>
+                  <p><strong>Email:</strong> <a href="mailto:hello@lumina.academy">hello@lumina.academy</a></p>
+                  <p><strong>Address:</strong> 123 Learning Ave, Springfield, IL 62701</p>
+                  <p><strong>Office Hours:</strong> Mon–Fri, 9:00 AM – 5:00 PM (CT)</p>
+                  <p><strong>Response Time:</strong> We aim to respond within 1–2 business days.</p>
+                </div>
+                <div>
+                  <h3>Follow Us</h3>
+                  <nav class="social" aria-label="Social media">
+                    <a href="https://x.com/" aria-label="X / Twitter" target="_blank" rel="noopener">✕</a>
+                    <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+                    <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener">▢</a>
+                    <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+                  </nav>
+                </div>
+              </div>
+
+              <h2 style="margin-top: 18px;">Send a Message</h2>
+              <form id="contact-form" class="form" action="#" method="post" novalidate>
+                <div class="row">
+                  <div>
+                    <label class="label" for="name">Full Name</label>
+                    <input class="input" type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+                  </div>
+                  <div>
+                    <label class="label" for="email">Email</label>
+                    <input class="input" type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+                  </div>
+                </div>
+                <div class="row">
+                  <div>
+                    <label class="label" for="phone">Phone (optional)</label>
+                    <input class="input" type="tel" id="phone" name="phone" placeholder="(555) 123-4567" autocomplete="tel">
+                  </div>
+                  <div>
+                    <label class="label" for="subject">Subject</label>
+                    <select class="select" id="subject" name="subject">
+                      <option>Admissions</option>
+                      <option>Programs &amp; Courses</option>
+                      <option>Partnerships</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                </div>
+                <div>
+                  <label class="label" for="message">Message</label>
+                  <textarea class="textarea" id="message" name="message" rows="5" placeholder="How can we help?" required></textarea>
+                  <p class="help" id="privacy-help">By submitting, you agree to our respectful use of your information to respond to your inquiry.</p>
+                </div>
+                <div>
+                  <button class="btn btn-primary" type="submit">Send Message</button>
+                  <span id="form-status" class="status" aria-live="polite" style="margin-left: 10px;"></span>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <div class="card">
+            <div class="card-body">
+              <h2>Find Us</h2>
+              <iframe class="map" title="Map to Lumina Academy" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=123+Learning+Ave+Springfield+IL+62701&output=embed"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-content">
+      <div>&copy; <span id="year"></span> Lumina Academy</div>
+      <div class="footer-links">
+        <nav class="social" aria-label="Social media">
+          <a href="https://x.com/" aria-label="X / Twitter" target="_blank" rel="noopener">✕</a>
+          <a href="https://www.facebook.com/" aria-label="Facebook" target="_blank" rel="noopener">f</a>
+          <a href="https://www.instagram.com/" aria-label="Instagram" target="_blank" rel="noopener">▢</a>
+          <a href="https://www.linkedin.com/" aria-label="LinkedIn" target="_blank" rel="noopener">in</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
